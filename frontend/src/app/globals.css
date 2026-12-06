@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* One dark "night at the venue" theme */
+:root {
+  color-scheme: dark;
+  --background: #0d0716;
+  --foreground: #f4eefc;
+  --surface: #1a1029;
+  --line: #3d2a59;
+  --accent: #7c3aed;
+  --accent-deep: #be185d;
+  --accent-soft: #c4b5fd;
+  --glow: #f472b6;
+  --spot: #22d3ee;
+}
+
+html {
+  background: var(--background);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-accent-soft: var(--accent-soft);
+  --color-glow: var(--glow);
+  --color-spot: var(--spot);
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif;
+}
+
+/* A fixed layer, so the stage stays put while results scroll */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("/background/default.svg") center bottom / cover no-repeat;
+}
+
+/* One background per music style, see src/lib/theme.ts */
+html[data-theme="rock"] body::before {
+  background-image: url("/background/rock.svg");
+}
+html[data-theme="pop"] body::before {
+  background-image: url("/background/pop.svg");
+}
+html[data-theme="metal"] body::before {
+  background-image: url("/background/metal.svg");
+}
+html[data-theme="indie"] body::before {
+  background-image: url("/background/indie.svg");
+}
+html[data-theme="jazz"] body::before {
+  background-image: url("/background/jazz.svg");
+}
+html[data-theme="blues"] body::before {
+  background-image: url("/background/blues.svg");
+}
+html[data-theme="classical"] body::before {
+  background-image: url("/background/classical.svg");
+}
+html[data-theme="electronic"] body::before {
+  background-image: url("/background/electronic.svg");
+}
+html[data-theme="techno"] body::before {
+  background-image: url("/background/techno.svg");
+}
+html[data-theme="house"] body::before {
+  background-image: url("/background/house.svg");
+}
+html[data-theme="hip-hop"] body::before {
+  background-image: url("/background/hip-hop.svg");
+}
+html[data-theme="rnb"] body::before {
+  background-image: url("/background/rnb.svg");
+}
+html[data-theme="reggae"] body::before {
+  background-image: url("/background/reggae.svg");
+}
+html[data-theme="folk"] body::before {
+  background-image: url("/background/folk.svg");
+}
+html[data-theme="country"] body::before {
+  background-image: url("/background/country.svg");
+}
+html[data-theme="latin"] body::before {
+  background-image: url("/background/latin.svg");
+}
+html[data-theme="world"] body::before {
+  background-image: url("/background/world.svg");
+}
+html[data-theme="opera"] body::before {
+  background-image: url("/background/opera.svg");
+}
+html[data-theme="musical"] body::before {
+  background-image: url("/background/musical.svg");
+}
